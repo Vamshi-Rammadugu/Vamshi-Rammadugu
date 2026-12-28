@@ -19,10 +19,11 @@ Building production Agentforce agents, Data Cloud integrations, and cloud-native
 ```
 Agentforce Agents  ──►  Custom @InvocableMethod Apex  ──►  Salesforce CRM
 Data Cloud DMOs    ──►  Snowflake External Data       ──►  Experience Site Chat
+Okta / Entra ID    ──►  SAML 2.0 · AMR/ACR · TOTP    ──►  Zero-Trust MFA
 Kubernetes / AWS   ──►  Terraform IaC                 ──►  Production SRE infra
 ```
 
-**At Salesforce (Oct 2023–Present):** Leading SEV1 incident response (−62% MTTR), Redis caching (3.8s → 450ms P95), HAProxy load balancing for RHEL 9 API fleet, Kafka pipelines for Einstein Conversation Insights.
+**At Salesforce (Oct 2023–Present):** Leading SEV1 incident response (−62% MTTR), Redis caching (3.8s → 450ms P95), HAProxy load balancing for RHEL 9 API fleet, Kafka pipelines for Einstein Conversation Insights, MFA/SSO rollouts for enterprise customers with AMR/ACR attribute enforcement.
 
 ---
 
@@ -36,6 +37,12 @@ Kubernetes / AWS   ──►  Terraform IaC                 ──►  Productio
 | SDR Agent | ECI email tracking · outbound prospecting · warm-lead routing | Agentforce · ECI |
 | Slack Integration Agent | CRM actions and deal alerts directly from Slack channels | Agentforce · Slack Connector |
 | Appointment Scheduler | Natural-language scheduling via Field Service actions | Agentforce · Field Service |
+
+## Enterprise Security & Identity
+
+| Project | What it does | Stack |
+|---------|-------------|-------|
+| MFA & SSO Platform | SAML 2.0 SSO federation (Okta + Microsoft Entra ID → Salesforce) with AMR/ACR attribute enforcement, mobile MFA, service account TOTP automation, and IP allowlisting | Okta · Entra ID · SAML 2.0 · OIDC · TOTP |
 
 ## Infrastructure Projects
 
@@ -72,6 +79,14 @@ Kubernetes / AWS   ──►  Terraform IaC                 ──►  Productio
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+
+**Identity & Security**
+
+![Okta](https://img.shields.io/badge/Okta-IdP-007DC1?style=flat&logo=okta&logoColor=white)
+![Microsoft Entra](https://img.shields.io/badge/Microsoft_Entra_ID-SSO-0078D4?style=flat&logo=microsoft&logoColor=white)
+![SAML](https://img.shields.io/badge/SAML_2.0-Federation-6C4FCF?style=flat)
+![OIDC](https://img.shields.io/badge/OIDC-AMR_%2F_ACR-6C4FCF?style=flat)
+![MFA](https://img.shields.io/badge/MFA-TOTP_%2F_Mobile-E34F26?style=flat)
 
 **Observability**
 
